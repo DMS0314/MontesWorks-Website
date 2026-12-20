@@ -109,3 +109,50 @@ footer p { margin: 4px 0; }
   .project-gallery { grid-template-columns: 1fr; }
   .project-gallery img { height: auto; max-height: 430px; object-fit: cover; }
 }
+
+
+/* Pressure washing — service details and paired project photos */
+main section[id] { scroll-margin-top: 90px; }
+.pressure-card { grid-column: span 3; min-height: 0; }
+.pressure-card h3 { margin-top: 10px; }
+.pressure-section { background: linear-gradient(130deg, #141418 0%, #0b0b0d 65%); border-block: 1px solid var(--line); }
+.pressure-intro { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 48px; align-items: center; }
+.pressure-intro .section-intro { margin-bottom: 18px; }
+.pressure-list { padding-left: 1.25em; margin: 0 0 27px; color: var(--white); }
+.pressure-list li { margin: 8px 0; }
+.pressure-list li::marker { color: var(--green); }
+.pressure-action, .comparison-pair figure { margin: 0; overflow: hidden; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+.pressure-action img, .comparison-pair img { width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; display: block; }
+.pressure-action figcaption { padding: 12px 16px; color: var(--muted); font-size: 14px; }
+.pressure-results { margin-top: 52px; }
+.pressure-results > h3 { font-size: clamp(26px, 3.5vw, 38px); margin-bottom: 4px; }
+.pressure-results > p { color: var(--muted); margin-bottom: 22px; }
+.comparison-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+.comparison { padding: 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.comparison h4 { font-size: 16px; margin: 0 0 14px; }
+.comparison-pair { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+.comparison-pair a { display: block; }
+.comparison-pair figcaption { padding: 9px 12px; font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+.comparison-pair figure:last-child figcaption { color: var(--green); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+@media (max-width: 940px) {
+  .nav-wrap { min-height: 70px; }
+  .menu-toggle { display: block; }
+  nav { display: none; position: absolute; top: 69px; left: 0; right: 0; background: #0b0b0d; flex-direction: column; align-items: stretch; gap: 0; padding: 12px 20px 24px; border-bottom: 1px solid var(--line); }
+  nav.open { display: flex; }
+  nav a { padding: 12px; }
+  .pressure-intro { gap: 26px; }
+  .comparison-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .pressure-card { grid-column: 1 / -1; }
+  .pressure-intro { grid-template-columns: 1fr; }
+  .pressure-results { margin-top: 36px; }
+}
+@media (max-width: 480px) {
+  .pressure-intro .btn { text-align: center; }
+  .comparison { padding: 10px; }
+  .comparison-pair { gap: 6px; }
+  .comparison-pair figcaption { padding: 8px; font-size: 12px; }
+}
+

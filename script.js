@@ -18,3 +18,9 @@ document.querySelector('#estimate-form').addEventListener('submit', event => {
   const body = `Name: ${fields.get('name')}\nContact: ${fields.get('contact')}\nService: ${fields.get('service')}\n\nProject details:\n${fields.get('details')}`;
   window.location.href = `mailto:montesworksllc@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
+
+// Preselect pressure washing without replacing the customer's other form entries.
+document.querySelectorAll('[data-service]').forEach(link => link.addEventListener('click', () => {
+  document.querySelector('#service').value = link.dataset.service;
+}));
+
