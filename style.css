@@ -156,3 +156,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
   .comparison-pair figcaption { padding: 8px; font-size: 12px; }
 }
 
+
+/* Driveway project: preserve the original framing of portrait and landscape photos. */
+.driveway-comparison { grid-column: 1 / -1; }
+.driveway-stages { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
+.driveway-stage h5 { font-size: 13px; margin: 0 0 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+.driveway-stage-after h5 { color: var(--green); }
+.driveway-stage .comparison-pair img { aspect-ratio: 1/1; object-fit: contain; background: #0b0b0d; }
+@media (max-width: 700px) { .driveway-stages { grid-template-columns: 1fr; gap: 20px; } }
+
